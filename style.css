@@ -1,0 +1,316 @@
+/* styles.css — BudgetMate brand styling */
+:root {
+  --dark: #0d1b2a;
+  --blue: #1e3a8a;
+  --muted: #6b7280;
+  --bg: #f7f9fc;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto,
+    "Helvetica Neue", Arial;
+}
+body {
+  background: var(--bg);
+  color: var(--dark);
+  line-height: 1.6;
+  font-size: 16px;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px;
+}
+
+/* NAV */
+header.site-header {
+  background: #0d1b2a;
+  border-bottom: 1px solid #e6eef2;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.03);
+}
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 28px;
+}
+.brand {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.brand img {
+  height: 60px;
+  background: white;
+  width: 150px;
+}
+.brand span {
+  font-weight: 700;
+  color: var(--dark);
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+/* NAV LINKS – DESKTOP */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HAMBURGER */
+.hamburger {
+  display: none;
+  font-size: 2rem;
+  cursor: pointer;
+}
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #0d1b2a;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #0d1b2a;
+    position: absolute;
+    top: 60px;
+    right: 20px;
+    padding: 15px;
+    border-radius: 6px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 70px;
+    right: 0;
+    background: #0d1b2a;
+    flex-direction: column;
+    width: 200px;
+    padding: 1rem;
+    display: none; /* hidden by default */
+  }
+
+  .nav-links.active {
+    display: flex; /* shown when toggled */
+  }
+
+  .hamburger {
+    display: block; /* show icon only on mobile */
+  }
+}
+.nav-links {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-weight: 500;
+}
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+/* HERO */
+.hero {
+  padding: 72px 0;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 28px;
+  align-items: center;
+}
+.hero h1 {
+  font-size: 40px;
+  color: var(--dark);
+  line-height: 1.05;
+  margin-bottom: 12px;
+}
+.hero p {
+  color: var(--muted);
+  margin-bottom: 18px;
+  font-size: 17px;
+}
+.btn-primary {
+  display: inline-block;
+  background: var(--blue);
+  color: var(--white);
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* FEATURES */
+.features {
+  padding: 64px 0;
+  background: var(--white);
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+.feature-card {
+  background: #fff;
+  padding: 22px;
+  border-radius: 12px;
+  border-top: 4px solid var(--blue);
+  box-shadow: 0 8px 20px rgba(10, 10, 10, 0.04);
+  transition: transform 0.25s ease;
+}
+.feature-card h3 {
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+.feature-card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* SERVICES */
+.services {
+  padding: 64px 0;
+}
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+.service {
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid #eef4fb;
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.03);
+}
+
+/* TAX GUIDE/LEAD MAGNETS */
+.resources {
+  padding: 64px 0;
+  background: var(--bg);
+}
+.resource-item {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(10, 10, 10, 0.03);
+}
+
+/* CONTACT */
+.contact-section {
+  padding: 64px 0;
+}
+.contact-form {
+  max-width: 720px;
+  margin: 0 auto;
+  background: white;
+  padding: 26px;
+  border-radius: 12px;
+  border: 1px solid #e9f0f8;
+  box-shadow: 0 8px 20px rgba(10, 10, 10, 0.04);
+}
+.contact-form input,
+.contact-form textarea,
+.contact-form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #e6eef2;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+.contact-form button {
+  background: var(--blue);
+  color: white;
+  border: none;
+  padding: 12px 16px;
+  border-radius: 8px;
+  width: 100%;
+  font-weight: 700;
+}
+
+/* FOOTER */
+.footer {
+  padding: 40px 0;
+  background: var(--dark);
+  color: white;
+  margin-top: 40px;
+}
+.footer .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  align-items: start;
+}
+.footer a {
+  color: #bfcbdc;
+  text-decoration: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .nav-links {
+    display: none;
+  }
+  .mobile-show {
+    display: block;
+  }
+}
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+}
